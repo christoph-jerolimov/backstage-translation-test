@@ -2,12 +2,13 @@ name: Update Backstage
 
 on:
   schedule:
-    # Every Monday at 09:00 CET (= 08:00 UTC; GitHub cron runs in UTC)
-    - cron: '0 8 * * 1'
+    # Every Monday at 09:23 CET (= 08:23 UTC; GitHub cron runs in UTC)
+    - cron: '23 8 * * 1'
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: update-backstage
@@ -75,6 +76,7 @@ jobs:
         env:
           VERSION: ${{ steps.release.outputs.version }}
           RELEASE: ${{ steps.release.outputs.release }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           if [ -z "$(git status --porcelain)" ]; then
@@ -86,3 +88,8 @@ jobs:
           git add -A
           git commit -m "Bump Backstage to $VERSION ($RELEASE)"
           git push origin HEAD:main
+
+          # GITHUB_TOKEN pushes do not trigger workflows; dispatch CI explicitly
+          sleep 3
+          gh workflow run ci.yml --ref main
+
