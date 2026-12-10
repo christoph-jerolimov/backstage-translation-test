@@ -3,87 +3,87 @@
   "refs": {
     "core-components": {
       "package": "@backstage/core-components",
-      "exportPath": "./alpha",
+      "exportPath": ".",
       "exportName": "coreComponentsTranslationRef"
     },
     "api-docs": {
       "package": "@backstage/plugin-api-docs",
-      "exportPath": "./alpha",
+      "exportPath": ".",
       "exportName": "apiDocsTranslationRef"
     },
     "catalog": {
       "package": "@backstage/plugin-catalog",
-      "exportPath": "./alpha",
+      "exportPath": ".",
       "exportName": "catalogTranslationRef"
     },
     "catalog-react": {
       "package": "@backstage/plugin-catalog-react",
-      "exportPath": "./alpha",
+      "exportPath": ".",
       "exportName": "catalogReactTranslationRef"
     },
     "search-react": {
       "package": "@backstage/plugin-search-react",
-      "exportPath": "./alpha",
+      "exportPath": ".",
       "exportName": "searchReactTranslationRef"
     },
     "user-settings": {
       "package": "@backstage/plugin-user-settings",
-      "exportPath": "./alpha",
+      "exportPath": ".",
       "exportName": "userSettingsTranslationRef"
     },
     "catalog-graph": {
       "package": "@backstage/plugin-catalog-graph",
-      "exportPath": "./alpha",
+      "exportPath": ".",
       "exportName": "catalogGraphTranslationRef"
     },
     "catalog-import": {
       "package": "@backstage/plugin-catalog-import",
-      "exportPath": "./alpha",
+      "exportPath": ".",
       "exportName": "catalogImportTranslationRef"
     },
     "home": {
       "package": "@backstage/plugin-home",
-      "exportPath": "./alpha",
+      "exportPath": ".",
       "exportName": "homeTranslationRef"
     },
     "home-react": {
       "package": "@backstage/plugin-home-react",
-      "exportPath": "./alpha",
+      "exportPath": ".",
       "exportName": "homeReactTranslationRef"
     },
     "kubernetes": {
       "package": "@backstage/plugin-kubernetes",
-      "exportPath": "./alpha",
+      "exportPath": ".",
       "exportName": "kubernetesTranslationRef"
     },
     "kubernetes-react": {
       "package": "@backstage/plugin-kubernetes-react",
-      "exportPath": "./alpha",
+      "exportPath": ".",
       "exportName": "kubernetesReactTranslationRef"
     },
     "plugin.notifications": {
       "package": "@backstage/plugin-notifications",
-      "exportPath": "./alpha",
+      "exportPath": ".",
       "exportName": "notificationsTranslationRef"
     },
     "org": {
       "package": "@backstage/plugin-org",
-      "exportPath": "./alpha",
+      "exportPath": ".",
       "exportName": "orgTranslationRef"
     },
     "scaffolder": {
       "package": "@backstage/plugin-scaffolder",
-      "exportPath": "./alpha",
+      "exportPath": ".",
       "exportName": "scaffolderTranslationRef"
     },
     "scaffolder-react": {
       "package": "@backstage/plugin-scaffolder-react",
-      "exportPath": "./alpha",
+      "exportPath": ".",
       "exportName": "scaffolderReactTranslationRef"
     },
     "search": {
       "package": "@backstage/plugin-search",
-      "exportPath": "./alpha",
+      "exportPath": ".",
       "exportName": "searchTranslationRef"
     },
     "techdocs": {
