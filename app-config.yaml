@@ -124,7 +124,7 @@ backend:
 #     - host: github.com
 #       token: ${GITHUB_TOKEN}
 
-proxy: {}
+proxy:
   ### Example for how to add a proxy endpoint for the frontend.
   ### A typical reason to do this is to handle HTTPS and CORS for internal services.
   # endpoints:
@@ -175,7 +175,6 @@ kubernetes: {}
 permission:
   # setting this to `false` will disable permissions
   enabled: true
-
 # see https://backstage.io/docs/ai/mcp-actions for more details
 # mcpActions:
 #   name: 'My Company Backstage' # defaults to "backstage"
