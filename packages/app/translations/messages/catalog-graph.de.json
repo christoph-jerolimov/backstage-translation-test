@@ -1,0 +1,23 @@
+{
+  "catalogGraphCard.title": "Beziehungen",
+  "catalogGraphCard.deepLinkTitle": "Graph anzeigen",
+  "catalogGraphPage.title": "Kataloggraph",
+  "catalogGraphPage.filterToggleButtonTitle": "Filter",
+  "catalogGraphPage.supportButtonDescription": "Beginnen Sie, Ihre Komponente zu verfolgen, indem Sie sie zum Softwarekatalog hinzufügen.",
+  "catalogGraphPage.simplifiedSwitchLabel": "Vereinfacht",
+  "catalogGraphPage.mergeRelationsSwitchLabel": "Beziehungen zusammenführen",
+  "catalogGraphPage.zoomOutDescription": "Verwenden Sie Pinch & Zoom, um im Diagramm zu navigieren. Klicken Sie, um den aktiven Knoten zu ändern, Umschalt+Klick, um zur Entität zu navigieren.",
+  "catalogGraphPage.curveFilter.title": "Kurve",
+  "catalogGraphPage.curveFilter.curveStepBefore": "Schritt davor",
+  "catalogGraphPage.curveFilter.curveMonotoneX": "Monoton X",
+  "catalogGraphPage.directionFilter.title": "Richtung",
+  "catalogGraphPage.directionFilter.leftToRight": "Links nach rechts",
+  "catalogGraphPage.directionFilter.rightToLeft": "Rechts nach links",
+  "catalogGraphPage.directionFilter.topToBottom": "Oben nach unten",
+  "catalogGraphPage.directionFilter.bottomToTop": "Unten nach oben",
+  "catalogGraphPage.maxDepthFilter.title": "Max. Tiefe",
+  "catalogGraphPage.maxDepthFilter.inputPlaceholder": "∞ Unendlich",
+  "catalogGraphPage.maxDepthFilter.clearButtonAriaLabel": "Maximale Tiefe löschen",
+  "catalogGraphPage.selectedKindsFilter.title": "Arten",
+  "catalogGraphPage.selectedRelationsFilter.title": "Beziehungen"
+}

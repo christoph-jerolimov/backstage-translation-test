@@ -1,0 +1,13 @@
+{
+  "searchBar.title": "Suche",
+  "searchBar.placeholder": "Suchen in {{org}}",
+  "searchBar.clearButtonTitle": "Löschen",
+  "searchFilter.allOptionTitle": "Alle",
+  "searchPagination.limitLabel": "Ergebnisse pro Seite:",
+  "searchPagination.limitText": "von {{num}}",
+  "noResultsDescription": "Leider wurden keine Ergebnisse gefunden",
+  "searchResultGroup.linkTitle": "Alle anzeigen",
+  "searchResultGroup.addFilterButtonTitle": "Filter hinzufügen",
+  "searchResultPager.next": "Weiter",
+  "searchResultPager.previous": "Zurück"
+}

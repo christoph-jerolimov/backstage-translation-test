@@ -1,0 +1,8 @@
+{
+  "entityContent.title": "Kubernetes",
+  "kubernetesContentPage.title": "Ihre Cluster",
+  "kubernetesContentPage.emptyState.title": "Keine Kubernetes-Ressourcen",
+  "kubernetesContentPage.emptyState.description": "Keine Ressourcen auf bekannten Clustern für {{entityName}}",
+  "kubernetesContentPage.permissionAlert.message": "Um Kubernetes-Objekte anzuzeigen, wenden Sie sich an Ihren Portaladministrator, damit er Ihnen die Berechtigungen „kubernetes.clusters.read“ und „kubernetes.resources.read“ erteilt.",
+  "kubernetesContentPage.permissionAlert.title": "Berechtigung erforderlich"
+}

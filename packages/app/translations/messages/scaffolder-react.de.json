@@ -1,0 +1,20 @@
+{
+  "workflow.noDescription": "Keine Beschreibung",
+  "passwordWidget.content": "Dieses Widget ist unsicher. Bitte verwenden Sie [`ui:field: Secret`](https://backstage.io/docs/features/software-templates/writing-templates/#using-secrets) anstelle von `ui:widget: password`",
+  "scaffolderPageContextMenu.createLabel": "Erstellen",
+  "scaffolderPageContextMenu.moreLabel": "mehr",
+  "scaffolderPageContextMenu.editorLabel": "Vorlagen verwalten",
+  "scaffolderPageContextMenu.actionsLabel": "Installierte Aktionen",
+  "scaffolderPageContextMenu.tasksLabel": "Aufgabenliste",
+  "scaffolderPageContextMenu.templatingExtensionsLabel": "Templating-Erweiterungen",
+  "stepper.backButtonText": "Zurück",
+  "stepper.nextButtonText": "Weiter",
+  "stepper.createButtonText": "Erstellen",
+  "stepper.reviewButtonText": "Prüfen",
+  "stepper.stepIndexLabel": "Schritt {{index, number}}",
+  "templateCategoryPicker.title": "Kategorien",
+  "templateCard.noDescription": "Keine Beschreibung",
+  "templateCard.chooseButtonText": "Auswählen",
+  "cardHeader.detailBtnTitle": "Vorlagenentitätsdetails anzeigen",
+  "templateOutputs.title": "Textausgabe"
+}

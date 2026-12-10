@@ -1,0 +1,9 @@
+{
+  "searchModal.viewFullResults": "Vollständige Ergebnisse anzeigen",
+  "searchType.tabs.allTitle": "Alle",
+  "searchType.allResults": "Alle Ergebnisse",
+  "searchType.accordion.collapse": "Einklappen",
+  "searchType.accordion.numberOfResults": "{{number}} Ergebnisse",
+  "searchType.accordion.allTitle": "Alle",
+  "sidebarSearchModal.title": "Suche"
+}
