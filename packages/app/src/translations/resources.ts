@@ -26,109 +26,109 @@ export default [
   createTranslationResource({
     ref: apiDocsTranslationRef,
     translations: {
-    "de": () => import('./../../translations/messages/api-docs.de.json'),
+      "de": () => import('./../../translations/messages/api-docs.de.json'),
     },
   }),
   createTranslationResource({
     ref: catalogTranslationRef,
     translations: {
-    "de": () => import('./../../translations/messages/catalog.de.json'),
+      "de": () => import('./../../translations/messages/catalog.de.json'),
     },
   }),
   createTranslationResource({
     ref: catalogGraphTranslationRef,
     translations: {
-    "de": () => import('./../../translations/messages/catalog-graph.de.json'),
+      "de": () => import('./../../translations/messages/catalog-graph.de.json'),
     },
   }),
   createTranslationResource({
     ref: catalogImportTranslationRef,
     translations: {
-    "de": () => import('./../../translations/messages/catalog-import.de.json'),
+      "de": () => import('./../../translations/messages/catalog-import.de.json'),
     },
   }),
   createTranslationResource({
     ref: catalogReactTranslationRef,
     translations: {
-    "de": () => import('./../../translations/messages/catalog-react.de.json'),
+      "de": () => import('./../../translations/messages/catalog-react.de.json'),
     },
   }),
   createTranslationResource({
     ref: coreComponentsTranslationRef,
     translations: {
-    "de": () => import('./../../translations/messages/core-components.de.json'),
+      "de": () => import('./../../translations/messages/core-components.de.json'),
     },
   }),
   createTranslationResource({
     ref: homeTranslationRef,
     translations: {
-    "de": () => import('./../../translations/messages/home.de.json'),
+      "de": () => import('./../../translations/messages/home.de.json'),
     },
   }),
   createTranslationResource({
     ref: homeReactTranslationRef,
     translations: {
-    "de": () => import('./../../translations/messages/home-react.de.json'),
+      "de": () => import('./../../translations/messages/home-react.de.json'),
     },
   }),
   createTranslationResource({
     ref: kubernetesTranslationRef,
     translations: {
-    "de": () => import('./../../translations/messages/kubernetes.de.json'),
+      "de": () => import('./../../translations/messages/kubernetes.de.json'),
     },
   }),
   createTranslationResource({
     ref: kubernetesReactTranslationRef,
     translations: {
-    "de": () => import('./../../translations/messages/kubernetes-react.de.json'),
+      "de": () => import('./../../translations/messages/kubernetes-react.de.json'),
     },
   }),
   createTranslationResource({
     ref: orgTranslationRef,
     translations: {
-    "de": () => import('./../../translations/messages/org.de.json'),
+      "de": () => import('./../../translations/messages/org.de.json'),
     },
   }),
   createTranslationResource({
     ref: notificationsTranslationRef,
     translations: {
-    "de": () => import('./../../translations/messages/plugin.notifications.de.json'),
+      "de": () => import('./../../translations/messages/plugin.notifications.de.json'),
     },
   }),
   createTranslationResource({
     ref: scaffolderTranslationRef,
     translations: {
-    "de": () => import('./../../translations/messages/scaffolder.de.json'),
+      "de": () => import('./../../translations/messages/scaffolder.de.json'),
     },
   }),
   createTranslationResource({
     ref: scaffolderReactTranslationRef,
     translations: {
-    "de": () => import('./../../translations/messages/scaffolder-react.de.json'),
+      "de": () => import('./../../translations/messages/scaffolder-react.de.json'),
     },
   }),
   createTranslationResource({
     ref: searchTranslationRef,
     translations: {
-    "de": () => import('./../../translations/messages/search.de.json'),
+      "de": () => import('./../../translations/messages/search.de.json'),
     },
   }),
   createTranslationResource({
     ref: searchReactTranslationRef,
     translations: {
-    "de": () => import('./../../translations/messages/search-react.de.json'),
+      "de": () => import('./../../translations/messages/search-react.de.json'),
     },
   }),
   createTranslationResource({
     ref: techdocsTranslationRef,
     translations: {
-    "de": () => import('./../../translations/messages/techdocs.de.json'),
+      "de": () => import('./../../translations/messages/techdocs.de.json'),
     },
   }),
   createTranslationResource({
     ref: userSettingsTranslationRef,
     translations: {
-    "de": () => import('./../../translations/messages/user-settings.de.json'),
+      "de": () => import('./../../translations/messages/user-settings.de.json'),
     },
   }),
 ];
