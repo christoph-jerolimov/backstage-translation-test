@@ -1,0 +1,88 @@
+name: Update Backstage
+
+on:
+  schedule:
+    # Every Monday at 09:00 CET (= 08:00 UTC; GitHub cron runs in UTC)
+    - cron: '0 8 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-backstage
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: yarn
+
+      - name: Enable Corepack
+        run: corepack enable
+
+      - name: Determine latest Backstage release (main vs. next)
+        id: release
+        run: |
+          set -euo pipefail
+
+          # Sparse clone of backstage/versions, only the v1/tags folder
+          git clone --quiet --depth 1 --filter=blob:none --sparse \
+            https://github.com/backstage/versions "$RUNNER_TEMP/versions"
+          git -C "$RUNNER_TEMP/versions" sparse-checkout set v1/tags
+
+          # v1/tags/main and v1/tags/next are symlinks to ../releases/<version>
+          main_version="$(basename "$(readlink "$RUNNER_TEMP/versions/v1/tags/main")")"
+          next_version="$(basename "$(readlink "$RUNNER_TEMP/versions/v1/tags/next")")"
+          echo "main: $main_version"
+          echo "next: $next_version"
+
+          # Pick the higher semver (handles prereleases like 1.58.0-next.2 correctly)
+          highest="$(npx --yes semver@7 "$main_version" "$next_version" | tail -n1)"
+          if [ "$highest" = "$main_version" ]; then
+            release=main
+          else
+            release=next
+          fi
+
+          current_version="$(node -p "require('./backstage.json').version")"
+          echo "current: $current_version"
+          echo "picked: $release ($highest)"
+
+          echo "release=$release" >> "$GITHUB_OUTPUT"
+          echo "version=$highest" >> "$GITHUB_OUTPUT"
+          echo "current=$current_version" >> "$GITHUB_OUTPUT"
+
+      - name: Install dependencies
+        if: steps.release.outputs.version != steps.release.outputs.current
+        run: yarn install --immutable
+
+      - name: Bump Backstage versions
+        if: steps.release.outputs.version != steps.release.outputs.current
+        run: yarn backstage-cli versions:bump --release ${{ steps.release.outputs.release }}
+
+      - name: Commit and push
+        if: steps.release.outputs.version != steps.release.outputs.current
+        env:
+          VERSION: ${{ steps.release.outputs.version }}
+          RELEASE: ${{ steps.release.outputs.release }}
+        run: |
+          set -euo pipefail
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No changes after bump."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Bump Backstage to $VERSION ($RELEASE)"
+          git push origin HEAD:main
