@@ -148,7 +148,7 @@ auth:
     guest: {}
 
 # see https://backstage.io/docs/features/software-templates/configuration for software template options
-scaffolder: {}
+scaffolder:
 
 catalog:
   import:
@@ -168,13 +168,23 @@ catalog:
       rules:
         - allow: [User, Group]
 
+    ## Uncomment these lines to add more example data
+    - type: file
+      target: ../../../../backstage/backstage/packages/catalog-model/examples/all.yaml
+
+    ## Uncomment these lines to add an example org
+    - type: file
+      target: ../../../..//backstage/backstage/packages/catalog-model/examples/acme-corp.yaml
+      rules:
+        - allow: [User, Group]
+
 # see https://backstage.io/docs/features/kubernetes/configuration for kubernetes configuration options
-kubernetes: {}
+kubernetes:
 
 # see https://backstage.io/docs/permissions/getting-started for more on the permission framework
 permission:
   # setting this to `false` will disable permissions
-  enabled: true
+  enabled: false
 # see https://backstage.io/docs/ai/mcp-actions for more details
 # mcpActions:
 #   name: 'My Company Backstage' # defaults to "backstage"
