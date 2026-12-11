@@ -23,6 +23,7 @@ const testPageTranslationRef = createTranslationRef({
       single: 'This is not a var: {var}.',
       double: 'This uses a var: {{var}}.',
       escape: 'This shows double { {\\{var}}.',
+      html: 'The {{bold}} should be shown bold!',
     },
   },
 });
@@ -36,6 +37,7 @@ const testPageMessagesDe = createTranslationMessages({
     'content.single': 'Das ist keine Variable: {var}.',
     'content.double': 'Das nutzt eine Variable: {{var}}.',
     'content.escape': 'Das zeigt doppelete { an: {{var}}.',
+    'content.html': 'Der {{bold}} sollte hervorgehoben werden.',
   },
 });
 
@@ -60,6 +62,7 @@ const TestPageContent = () => {
         <Text as="p">{t('content.single')}</Text>
         <Text as="p">{t('content.double', { var: 'VAR-VALUE' })}</Text>
         <Text as="p">{t('content.escape')}</Text>
+        <Text as="p">{t('content.html', { bold: <strong>BOLD-VALUE</strong> })}</Text>
       </Flex>
     </Container>
   );
