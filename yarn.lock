@@ -3541,7 +3541,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@backstage/plugin-catalog-react@npm:4.0.1-next.2":
+"@backstage/plugin-catalog-react@npm:4.0.1-next.2, @backstage/plugin-catalog-react@npm:^4.0.1-next.2":
   version: 4.0.1-next.2
   resolution: "@backstage/plugin-catalog-react@npm:4.0.1-next.2"
   dependencies:
@@ -3800,7 +3800,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@backstage/plugin-kubernetes-react@npm:0.7.0-next.2":
+"@backstage/plugin-kubernetes-react@npm:0.7.0-next.2, @backstage/plugin-kubernetes-react@npm:^0.7.0-next.2":
   version: 0.7.0-next.2
   resolution: "@backstage/plugin-kubernetes-react@npm:0.7.0-next.2"
   dependencies:
@@ -4280,7 +4280,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@backstage/plugin-scaffolder-react@npm:3.1.0-next.2":
+"@backstage/plugin-scaffolder-react@npm:3.1.0-next.2, @backstage/plugin-scaffolder-react@npm:^3.1.0-next.2":
   version: 3.1.0-next.2
   resolution: "@backstage/plugin-scaffolder-react@npm:3.1.0-next.2"
   dependencies:
@@ -4507,7 +4507,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@backstage/plugin-search-react@npm:1.12.1-next.2":
+"@backstage/plugin-search-react@npm:1.12.1-next.2, @backstage/plugin-search-react@npm:^1.12.1-next.2":
   version: 1.12.1-next.2
   resolution: "@backstage/plugin-search-react@npm:1.12.1-next.2"
   dependencies:
@@ -14308,13 +14308,17 @@ __metadata:
     "@backstage/plugin-catalog": "npm:^2.1.1-next.2"
     "@backstage/plugin-catalog-graph": "npm:^0.7.0-next.2"
     "@backstage/plugin-catalog-import": "npm:^0.13.21-next.1"
+    "@backstage/plugin-catalog-react": "npm:^4.0.1-next.2"
     "@backstage/plugin-home": "npm:^0.9.13-next.2"
     "@backstage/plugin-home-react": "npm:^0.1.45-next.2"
     "@backstage/plugin-kubernetes": "npm:^0.12.26-next.2"
+    "@backstage/plugin-kubernetes-react": "npm:^0.7.0-next.2"
     "@backstage/plugin-notifications": "npm:^0.6.3-next.2"
     "@backstage/plugin-org": "npm:^0.8.2-next.2"
     "@backstage/plugin-scaffolder": "npm:^1.41.1-next.2"
+    "@backstage/plugin-scaffolder-react": "npm:^3.1.0-next.2"
     "@backstage/plugin-search": "npm:^1.8.1-next.2"
+    "@backstage/plugin-search-react": "npm:^1.12.1-next.2"
     "@backstage/plugin-signals": "npm:^0.0.38-next.2"
     "@backstage/plugin-techdocs": "npm:^1.20.1-next.2"
     "@backstage/plugin-techdocs-module-addons-contrib": "npm:^1.2.1-next.1"
